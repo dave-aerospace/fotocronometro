@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720" width="1100" height="720" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1100" height="720" fill="#f8fafc" rx="12"/>
+  <text x="550" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#1e293b">Schema dei Collegamenti — Fotocronometro Arduino</text>
+
+  <!-- ARDUINO UNO -->
+  <rect x="40" y="130" width="230" height="470" rx="10" fill="#00878f" stroke="#005f66" stroke-width="3"/>
+  <rect x="65" y="105" width="55" height="35" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+  <text x="92" y="127" text-anchor="middle" font-size="11" font-weight="bold" fill="#334155">USB</text>
+  <rect x="175" y="105" width="50" height="35" rx="3" fill="#1e293b"/>
+  <text x="200" y="127" text-anchor="middle" font-size="11" font-weight="bold" fill="#f8fafc">DC</text>
+  <text x="155" y="185" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">ARDUINO</text>
+  <text x="155" y="207" text-anchor="middle" font-size="14" font-weight="bold" fill="#e2e8f0">UNO</text>
+
+  <!-- Arduino Pins (Right edge) -->
+  <g font-size="12" font-weight="bold" fill="#ffffff">
+    <rect x="242" y="225" width="28" height="20" rx="3" fill="#dc2626"/><text x="256" y="239" text-anchor="middle">5V</text>
+    <rect x="242" y="255" width="28" height="20" rx="3" fill="#1e293b"/><text x="256" y="269" text-anchor="middle">GND</text>
+    <rect x="242" y="295" width="28" height="20" rx="3" fill="#334155"/><text x="256" y="309" text-anchor="middle">12</text>
+    <rect x="242" y="320" width="28" height="20" rx="3" fill="#334155"/><text x="256" y="334" text-anchor="middle">11</text>
+    <rect x="242" y="345" width="28" height="20" rx="3" fill="#334155"/><text x="256" y="359" text-anchor="middle">5</text>
+    <rect x="242" y="370" width="28" height="20" rx="3" fill="#334155"/><text x="256" y="384" text-anchor="middle">4</text>
+    <rect x="242" y="395" width="28" height="20" rx="3" fill="#334155"/><text x="256" y="409" text-anchor="middle">3</text>
+    <rect x="242" y="420" width="28" height="20" rx="3" fill="#334155"/><text x="256" y="434" text-anchor="middle">2</text>
+    <rect x="242" y="460" width="28" height="20" rx="3" fill="#334155"/><text x="256" y="474" text-anchor="middle">10</text>
+    <rect x="242" y="490" width="28" height="20" rx="3" fill="#334155"/><text x="256" y="504" text-anchor="middle">9</text>
+    <rect x="242" y="530" width="28" height="20" rx="3" fill="#334155"/><text x="256" y="544" text-anchor="middle">7</text>
+    <rect x="242" y="560" width="28" height="20" rx="3" fill="#334155"/><text x="256" y="574" text-anchor="middle">6</text>
+  </g>
+
+  <!-- 5V & GND BUS BARS -->
+  <!-- 5V Bus (Red) -->
+  <path d="M 270 235 L 330 235 L 330 90 L 720 90" fill="none" stroke="#e53935" stroke-width="3"/>
+  <circle cx="330" cy="235" r="4" fill="#e53935"/>
+  <text x="340" y="83" font-size="12" font-weight="bold" fill="#e53935">Bus +5V</text>
+
+  <!-- GND Bus (Black) -->
+  <path d="M 270 265 L 350 265 L 350 655 L 720 655" fill="none" stroke="#212121" stroke-width="3"/>
+  <circle cx="350" cy="265" r="4" fill="#212121"/>
+  <text x="360" y="673" font-size="12" font-weight="bold" fill="#212121">Bus GND</text>
+
+  <!-- LCD 1602 -->
+  <rect x="740" y="70" width="320" height="250" rx="8" fill="#15803d" stroke="#14532d" stroke-width="3"/>
+  <rect x="765" y="120" width="270" height="120" rx="4" fill="#1e3a8a" stroke="#0f172a" stroke-width="2"/>
+  <text x="900" y="175" text-anchor="middle" font-size="18" font-weight="bold" fill="#93c5fd">FOTOCRONOMETRO</text>
+  <text x="900" y="202" text-anchor="middle" font-size="14" fill="#bfdbfe">Tempo (m, s, ms)</text>
+  <text x="900" y="295" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Display LCD 1602</text>
+
+  <!-- LCD Pins (Left edge of LCD) -->
+  <g font-size="10" font-weight="bold" fill="#ffffff">
+    <text x="748" y="95">VDD</text>
+    <text x="748" y="112">LED+</text>
+    <text x="748" y="135">RS</text>
+    <text x="748" y="155">E</text>
+    <text x="748" y="175">D4</text>
+    <text x="748" y="195">D5</text>
+    <text x="748" y="215">D6</text>
+    <text x="748" y="235">D7</text>
+    <text x="748" y="255">VSS/V0/RW/LED-</text>
+  </g>
+
+  <!-- LCD Power Wires -->
+  <!-- 220 Ohm Resistor on VDD -->
+  <path d="M 650 90 L 670 90" fill="none" stroke="#e53935" stroke-width="3"/>
+  <rect x="670" y="83" width="36" height="14" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+  <text x="688" y="94" text-anchor="middle" font-size="9" font-weight="bold" fill="#78350f">220Ω</text>
+  <path d="M 706 90 L 740 90" fill="none" stroke="#e53935" stroke-width="3"/>
+  <!-- LED+ direct to 5V -->
+  <path d="M 650 90 L 650 108 L 740 108" fill="none" stroke="#e53935" stroke-width="3"/>
+  <circle cx="650" cy="90" r="3.5" fill="#e53935"/>
+
+  <!-- LCD GND -->
+  <path d="M 740 251 L 710 251 L 710 655" fill="none" stroke="#212121" stroke-width="3"/>
+  <circle cx="710" cy="655" r="3.5" fill="#212121"/>
+
+  <!-- LCD Data/Control Wires -->
+  <path d="M 270 305 L 610 305 L 610 131 L 740 131" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <path d="M 270 330 L 620 330 L 620 151 L 740 151" fill="none" stroke="#0284c7" stroke-width="2.5"/>
+  <path d="M 270 355 L 630 355 L 630 171 L 740 171" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+  <path d="M 270 380 L 640 380 L 640 191 L 740 191" fill="none" stroke="#db2777" stroke-width="2.5"/>
+  <path d="M 270 405 L 650 405 L 650 211 L 740 211" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+  <path d="M 270 430 L 660 430 L 660 231 L 740 231" fill="none" stroke="#ca8a04" stroke-width="2.5"/>
+
+  <!-- SENSOR 1 & 2 (E18-D80NK) -->
+  <rect x="740" y="345" width="320" height="75" rx="8" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+  <text x="900" y="375" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Sensore 1 (t_inizio) — E18-D80NK</text>
+  <text x="900" y="398" text-anchor="middle" font-size="11" fill="#94a3b8">5V (Marrone) | GND (Blu) | Segnale (Nero) → Pin 9</text>
+  <path d="M 330 90 L 420 90 L 420 360 L 740 360" fill="none" stroke="#e53935" stroke-width="3"/>
+  <path d="M 740 382 L 450 382 L 450 500 L 270 500" fill="none" stroke="#16a34a" stroke-width="3"/>
+  <path d="M 740 404 L 690 404 L 690 655" fill="none" stroke="#212121" stroke-width="3"/>
+
+  <rect x="740" y="435" width="320" height="75" rx="8" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+  <text x="900" y="465" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Sensore 2 (t_fine) — E18-D80NK</text>
+  <text x="900" y="488" text-anchor="middle" font-size="11" fill="#94a3b8">5V (Marrone) | GND (Blu) | Segnale (Nero) → Pin 10</text>
+  <path d="M 420 360 L 420 450 L 740 450" fill="none" stroke="#e53935" stroke-width="3"/>
+  <circle cx="420" cy="360" r="3.5" fill="#e53935"/>
+  <path d="M 740 470 L 270 470" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <path d="M 740 494 L 690 494" fill="none" stroke="#212121" stroke-width="3"/>
+  <circle cx="690" cy="494" r="3.5" fill="#212121"/>
+  <circle cx="690" cy="655" r="3.5" fill="#212121"/>
+
+  <!-- BUZZER -->
+  <rect x="740" y="525" width="150" height="75" rx="8" fill="#334155" stroke="#0f172a" stroke-width="2"/>
+  <text x="815" y="555" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Cicalino</text>
+  <text x="815" y="575" text-anchor="middle" font-size="11" fill="#cbd5e1">Pin 7 (+) | GND (-)</text>
+  <path d="M 270 540 L 740 540" fill="none" stroke="#0891b2" stroke-width="3"/>
+  <path d="M 740 582 L 690 582" fill="none" stroke="#212121" stroke-width="3"/>
+  <circle cx="690" cy="582" r="3.5" fill="#212121"/>
+
+  <!-- RESET BUTTON + 10k PULL-DOWN -->
+  <rect x="910" y="525" width="150" height="75" rx="8" fill="#991b1b" stroke="#450a0a" stroke-width="2"/>
+  <text x="985" y="555" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Pulsante RESET</text>
+  <text x="985" y="575" text-anchor="middle" font-size="11" fill="#fecaca">5V → Pin 6 + 10kΩ</text>
+
+  <!-- 5V to Reset Button (routed above LCD and down right side) -->
+  <path d="M 420 90 L 420 55 L 1080 55 L 1080 562 L 1060 562" fill="none" stroke="#e53935" stroke-width="3"/>
+  <circle cx="420" cy="90" r="3.5" fill="#e53935"/>
+
+  <!-- Reset Button to Pin 6 -->
+  <path d="M 950 600 L 950 620 L 490 620 L 490 570 L 270 570" fill="none" stroke="#9333ea" stroke-width="3"/>
+
+  <!-- 10k Pull-down Resistor to GND -->
+  <path d="M 950 620 L 950 632" fill="none" stroke="#212121" stroke-width="3"/>
+  <rect x="932" y="632" width="36" height="14" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+  <text x="950" y="643" text-anchor="middle" font-size="9" font-weight="bold" fill="#78350f">10kΩ</text>
+  <path d="M 950 646 L 950 655 L 710 655" fill="none" stroke="#212121" stroke-width="3"/>
+  <circle cx="950" cy="620" r="3.5" fill="#9333ea"/>
+
+  <!-- Legend -->
+  <g font-size="11" font-weight="bold" fill="#334155">
+    <line x1="40" y1="695" x2="70" y2="695" stroke="#e53935" stroke-width="4"/><text x="76" y="699">5V</text>
+    <line x1="115" y1="695" x2="145" y2="695" stroke="#212121" stroke-width="4"/><text x="151" y="699">GND</text>
+    <line x1="195" y1="695" x2="225" y2="695" stroke="#16a34a" stroke-width="4"/><text x="231" y="699">Sensore 1 (Pin 9)</text>
+    <line x1="345" y1="695" x2="375" y2="695" stroke="#ea580c" stroke-width="4"/><text x="381" y="699">Sensore 2 (Pin 10)</text>
+    <line x1="505" y1="695" x2="535" y2="695" stroke="#0891b2" stroke-width="4"/><text x="541" y="699">Cicalino (Pin 7)</text>
+    <line x1="645" y1="695" x2="675" y2="695" stroke="#9333ea" stroke-width="4"/><text x="681" y="699">Reset (Pin 6)</text>
+    <line x1="770" y1="695" x2="800" y2="695" stroke="#2563eb" stroke-width="4"/><text x="806" y="699">Dati/Controllo LCD</text>
+  </g>
+</svg>
